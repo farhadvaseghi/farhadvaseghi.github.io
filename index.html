@@ -1,556 +1,853 @@
-  <!DOCTYPE html>
-  <html lang="en" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Farhad Vaseghi | AI & Software Engineer</title>
-    <meta name="description" content="Portfolio of Farhad Vaseghi - M.Sc. Autonomy Technologies, AI Engineer, Embedded
-  Software & Test Automation Specialist." />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700;800&dis
-  play=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <title>Farhad Vaseghi | Software, Embedded &amp; AI Engineer</title>
+  <meta name="description" content="Portfolio of Farhad Vaseghi — M.Sc. Autonomy Technologies at FAU Erlangen-Nürnberg. Software development in Python and C++, test automation and CI/CD, embedded and FPGA design, machine learning and computer vision." />
+  <meta name="author" content="Farhad Vaseghi" />
+  <link rel="canonical" href="https://farhadvaseghi.github.io/" />
+  <meta name="theme-color" content="#0b0f19" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
 
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
+  <!-- Open Graph / link previews (LinkedIn, WhatsApp, Slack, email clients) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://farhadvaseghi.github.io/" />
+  <meta property="og:title" content="Farhad Vaseghi | Software, Embedded &amp; AI Engineer" />
+  <meta property="og:description" content="M.Sc. Autonomy Technologies at FAU Erlangen-Nürnberg. Python and C++ software development, test automation and CI/CD, embedded and FPGA design, machine learning and computer vision." />
+  <meta property="og:locale" content="en_GB" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Farhad Vaseghi | Software, Embedded &amp; AI Engineer" />
+  <meta name="twitter:description" content="M.Sc. Autonomy Technologies at FAU Erlangen-Nürnberg. Software, embedded systems and applied AI." />
 
-    <!-- Navigation -->
-    <header class="navbar">
-      <div class="nav-container">
-        <a href="#hero" class="nav-logo">&lt;FarhadVaseghi /&gt;</a>
+  <!-- Inline SVG favicon: no extra file, no extra request -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236366f1'/%3E%3Ctext x='50%25' y='54%25' font-family='system-ui,sans-serif' font-size='34' font-weight='700' fill='white' text-anchor='middle' dominant-baseline='middle'%3EFV%3C/text%3E%3C/svg%3E" />
 
-        <nav class="nav-links" id="nav-links">
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
-        </nav>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&amp;family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
-        <div class="nav-actions">
-          <button id="theme-toggle" aria-label="Toggle Theme" class="icon-btn">
-            <i class="fa-solid fa-moon"></i>
-          </button>
-          <button id="mobile-menu-btn" aria-label="Toggle Menu" class="icon-btn mobile-only">
-            <i class="fa-solid fa-bars"></i>
-          </button>
-        </div>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Structured data: helps search engines and recruiter tooling read the page -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Farhad Vaseghi",
+    "url": "https://farhadvaseghi.github.io/",
+    "email": "mailto:farhadvaseghi1998@gmail.com",
+    "jobTitle": "Software, Embedded and AI Engineer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Erlangen", "addressCountry": "DE" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg" },
+      { "@type": "CollegeOrUniversity", "name": "Isfahan University of Technology" }
+    ],
+    "sameAs": [
+      "https://github.com/farhadvaseghi",
+      "https://www.linkedin.com/in/farhad-vaseghi"
+    ],
+    "knowsLanguage": ["en", "de", "fa"]
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">&lt;FarhadVaseghi /&gt;</a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle colour theme" class="icon-btn">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" class="icon-btn mobile-only">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-      <div class="hero-content">
-        <div class="badge"><i class="fa-solid fa-graduation-cap"></i> M.Sc. Autonomy Technologies @ FAU</div>
-        <h1 class="hero-title">Farhad <span class="highlight">Vaseghi</span></h1>
-        <h2 class="hero-subtitle">
-          I am an <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
-        </h2>
-        <p class="hero-description">
-          Specializing in Artificial Intelligence, Software Development, Automated Testing, Embedded Software Systems, and
-  Autonomous Robotics.
+  <main id="main">
+
+  <!-- Hero -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <div class="badge"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> M.Sc. Autonomy Technologies @ FAU — graduating Nov 2026</div>
+      <h1 class="hero-title">Farhad <span class="highlight">Vaseghi</span></h1>
+      <h2 class="hero-subtitle">
+        I am a <span id="typewriter" class="typewriter-text"></span><span class="cursor" aria-hidden="true">|</span>
+      </h2>
+      <p class="hero-description">
+        Electrical engineer turned software engineer. I build and test production Python and C++ systems,
+        design digital logic on FPGAs, automate industrial hardware, and train deep-learning models for
+        perception and prediction.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-code" aria-hidden="true"></i> Explore Projects</a>
+        <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contact Me</a>
+      </div>
+
+      <div class="social-links">
+        <a href="https://github.com/farhadvaseghi" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/farhad-vaseghi" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+        <a href="mailto:farhadvaseghi1998@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-graphic">
+      <div class="code-card glass">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-title">profile.json</span>
+        </div>
+<pre><code class="language-json">{
+  <span class="key">"name"</span>: <span class="string">"Farhad Vaseghi"</span>,
+  <span class="key">"degree"</span>: <span class="string">"M.Sc. Autonomy Technologies"</span>,
+  <span class="key">"university"</span>: <span class="string">"FAU Erlangen-Nürnberg"</span>,
+  <span class="key">"location"</span>: <span class="string">"Erlangen, Germany"</span>,
+  <span class="key">"coreDomains"</span>: [
+    <span class="string">"Software Development (Python, C++)"</span>,
+    <span class="string">"Test Automation &amp; CI/CD"</span>,
+    <span class="string">"Embedded Systems &amp; FPGA"</span>,
+    <span class="string">"Machine Learning &amp; Computer Vision"</span>
+  ],
+  <span class="key">"languages"</span>: [<span class="string">"English C1"</span>, <span class="string">"German B2"</span>, <span class="string">"Persian native"</span>],
+  <span class="key">"workAuthorisation"</span>: <span class="string">"No visa sponsorship required"</span>,
+  <span class="key">"availableFrom"</span>: <span class="string">"December 2026"</span>,
+  <span class="key">"status"</span>: <span class="string">"Open to software, embedded &amp; AI roles"</span>
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Education -->
+  <section id="about" class="section">
+    <div class="section-header">
+      <h2 class="section-title">About &amp; Education</h2>
+      <div class="section-underline"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text glass">
+        <p>
+          I am completing an <strong>M.Sc. in Autonomy Technologies at FAU Erlangen-Nürnberg</strong>, built on a
+          <strong>B.Sc. in Electrical Engineering</strong>. That combination is deliberate: I am equally comfortable
+          writing the software and understanding the hardware it runs on.
+        </p>
+        <p>
+          My professional work has been in <strong>software development (Python, C++)</strong>,
+          <strong>automated testing and CI/CD pipelines</strong> (PyTest, Playwright, Jenkins, GitHub Actions, Linux),
+          <strong>embedded and control systems</strong>, and <strong>deep learning for perception</strong>
+          (PyTorch, OpenCV, ROS, SLAM). Alongside that I design digital logic in Verilog and VHDL on Xilinx FPGAs
+          and build PLC automation in Siemens TIA Portal.
+        </p>
+        <p>
+          What I care about most is work that holds up: readable architecture, tests that actually catch regressions,
+          and documentation a colleague can act on without asking me.
         </p>
 
-        <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-code"></i> Explore Projects</a>
-          <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        <div class="quick-facts">
+          <div class="fact"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Erlangen, Germany — open to relocation</span></div>
+          <div class="fact"><i class="fa-solid fa-passport" aria-hidden="true"></i><span>No visa sponsorship required</span></div>
+          <div class="fact"><i class="fa-solid fa-language" aria-hidden="true"></i><span>English C1 · German B2 · Persian native</span></div>
+          <div class="fact"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><span>Full-time from Dec 2026 · working student until then</span></div>
         </div>
 
-        <div class="social-links">
-          <a href="https://github.com/farhadvaseghi" target="_blank" aria-label="GitHub"><i class="fa-brands
-  fa-github"></i></a>
-          <a href="https://linkedin.com/in/farhad-vaseghi" target="_blank" aria-label="LinkedIn"><i class="fa-brands
-  fa-linkedin"></i></a>
-          <a href="mailto:farhadvaseghi1998@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-        </div>
-      </div>
-
-      <div class="hero-graphic">
-        <div class="code-card glass">
-          <div class="code-header">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-            <span class="code-title">profile.json</span>
+        <div class="education-container">
+          <h3><i class="fa-solid fa-university" aria-hidden="true"></i> Education</h3>
+          <div class="edu-item">
+            <div class="edu-date">Apr 2024 — Nov 2026</div>
+            <div class="edu-details">
+              <strong>M.Sc. Autonomy Technologies</strong>
+              <p>Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany</p>
+            </div>
           </div>
-          <pre><code class="language-json">{
-    <span class="key">"name"</span>: <span class="string">"Farhad Vaseghi"</span>,
-    <span class="key">"degree"</span>: <span class="string">"M.Sc. Autonomy Technologies"</span>,
-    <span class="key">"location"</span>: <span class="string">"Erlangen, Germany"</span>,
-    <span class="key">"coreDomains"</span>: [
-      <span class="string">"Software Development & PyTest"</span>,
-      <span class="string">"Embedded Software & DSP"</span>,
-      <span class="string">"Deep Learning & Computer Vision"</span>
-    ],
-    <span class="key">"status"</span>: <span class="string">"Open to AI & Software Opportunities"</span>
-  }</code></pre>
+          <div class="edu-item">
+            <div class="edu-date">Sep 2017 — Jul 2021</div>
+            <div class="edu-details">
+              <strong>B.Sc. Electrical Engineering</strong>
+              <p>Isfahan University of Technology, Iran</p>
+            </div>
+          </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- About & Education Section -->
-    <section id="about" class="section">
-      <div class="section-header">
-        <h2 class="section-title">About & Education</h2>
-        <div class="section-underline"></div>
-      </div>
-      <div class="about-grid">
-        <div class="about-text glass">
-          <p>
-            I am a Master's student in <strong>Autonomy Technologies at FAU Erlangen-Nürnberg</strong> with a strong
-  background in Electrical Engineering, AI, and Software Systems.
+  <!-- Work Experience -->
+  <section id="experience" class="section">
+    <div class="section-header">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="section-underline"></div>
+    </div>
+
+    <div class="timeline">
+
+      <!-- FAU LITES -->
+      <article class="timeline-item glass">
+        <div class="timeline-badge"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>Python Software Developer (Research Assistant)</h3>
+              <h4 class="company">FAU Erlangen-Nürnberg — LITES Chair, Germany</h4>
+            </div>
+            <span class="timeline-date">Aug 2026 — Present</span>
+          </div>
+          <ul>
+            <li>Maintain and extend a distributed Python software architecture for particle-motion simulation across multiple project repositories.</li>
+            <li>Refactored a 3D visualisation GUI into object-oriented class structures and added the documentation it had been missing.</li>
+            <li>Built an interactive 3D tool for designing and randomly generating vessel networks.</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tag">Python</span>
+            <span class="tag">OOP</span>
+            <span class="tag">3D Visualisation</span>
+            <span class="tag">Scientific Computing</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- FAU IPT -->
+      <article class="timeline-item glass">
+        <div class="timeline-badge"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>Data Analyst — Technology Transfer (Research Assistant)</h3>
+              <h4 class="company">FAU Erlangen-Nürnberg — IPT Chair, Germany</h4>
+            </div>
+            <span class="timeline-date">Apr 2026 — Present</span>
+          </div>
+          <ul>
+            <li>Run market-pull and technology-push analyses for the technology transfer of the CRC 1411 research centre.</li>
+            <li>Automated the analysis in Python and pandas, with a systematic data-quality assessment carried out first.</li>
+            <li>Built interactive HTML dashboards and a prioritised outreach shortlist for the project leads.</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Data Analysis</span>
+            <span class="tag">Tracxn</span>
+            <span class="tag">HTML / JavaScript</span>
+            <span class="tag">Excel</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- FAU CTFM -->
+      <article class="timeline-item glass">
+        <div class="timeline-badge"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>Software-Hardware Developer (Research Assistant)</h3>
+              <h4 class="company">FAU Erlangen-Nürnberg — CTFM Chair, Germany</h4>
+            </div>
+            <span class="timeline-date">Apr 2026 — Jul 2026</span>
+          </div>
+          <ul>
+            <li>Developed an event-driven Python backend with asynchronous I/O and multithreading for real-time control.</li>
+            <li>Built a PySide6 desktop application on the Model-View-Controller pattern with SQLite integration.</li>
+            <li>Automated the 24 pneumatic valves of an ALD reactor using an Arduino Mega and Python.</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tag">Python</span>
+            <span class="tag">PySide6</span>
+            <span class="tag">Async I/O</span>
+            <span class="tag">Multithreading</span>
+            <span class="tag">Arduino Mega</span>
+            <span class="tag">SQLite</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Fraunhofer -->
+      <article class="timeline-item glass">
+        <div class="timeline-badge"><i class="fa-solid fa-vial" aria-hidden="true"></i></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>Software Test Automation Engineer</h3>
+              <h4 class="company">Fraunhofer Institute — Germany</h4>
+            </div>
+            <span class="timeline-date">Mar 2025 — Apr 2026</span>
+          </div>
+          <ul>
+            <li>Built scalable test frameworks in Python, Bash and PyTest to validate DSP algorithms on Linux.</li>
+            <li>Optimised Jenkins CI/CD pipelines for the continuous validation of embedded audio applications.</li>
+            <li>Automated tests with Playwright across unit, integration and end-to-end levels.</li>
+            <li>Designed interactive HMIs in JavaScript and Max/MSP to streamline the testing workflow.</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tag">Python</span>
+            <span class="tag">PyTest</span>
+            <span class="tag">Playwright</span>
+            <span class="tag">Jenkins</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">Bash</span>
+            <span class="tag">Linux</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- FAU LHFT -->
+      <article class="timeline-item glass">
+        <div class="timeline-badge"><i class="fa-solid fa-robot" aria-hidden="true"></i></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>Robotics Software Engineer (Research Assistant)</h3>
+              <h4 class="company">FAU Erlangen-Nürnberg — LHFT Chair, Germany</h4>
+            </div>
+            <span class="timeline-date">Aug 2024 — Oct 2024</span>
+          </div>
+          <ul>
+            <li>Developed SLAM-based self-exploration and path-planning algorithms for autonomous navigation.</li>
+            <li>Simulated and evaluated robot behaviour and mapping performance with ROS and Gazebo.</li>
+            <li>Implemented spatial data processing in C++ and Python for precise indoor tracking.</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tag">ROS</span>
+            <span class="tag">Gazebo</span>
+            <span class="tag">SLAM</span>
+            <span class="tag">C++</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- RASA MOJE -->
+      <article class="timeline-item glass">
+        <div class="timeline-badge"><i class="fa-solid fa-car" aria-hidden="true"></i></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <div>
+              <h3>Embedded Systems &amp; Signal Processing Intern</h3>
+              <h4 class="company">RASA MOJE Company — Iran</h4>
+            </div>
+            <span class="timeline-date">Jul 2020 — Mar 2021</span>
+          </div>
+          <ul>
+            <li>Designed a modular real-time signal-processing framework (FFT, digital filtering) in MATLAB for ADAS.</li>
+            <li>Interfaced TI mmWave radar hardware to capture and validate raw FMCW sensor data.</li>
+            <li>Built MATLAB GUIs for real-time visualisation of signal-processing results.</li>
+          </ul>
+          <div class="tech-tags">
+            <span class="tag">MATLAB</span>
+            <span class="tag">Simulink</span>
+            <span class="tag">TI AWR1243 mmWave</span>
+            <span class="tag">DCA1000EVM</span>
+            <span class="tag">FFT</span>
+            <span class="tag">ADAS</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="section-header">
+      <h2 class="section-title">Projects</h2>
+      <div class="section-underline"></div>
+      <p class="section-subtitle">Fourteen projects across software, embedded, automation and AI. Filter by domain.</p>
+    </div>
+
+    <div class="project-filters" role="group" aria-label="Filter projects by domain">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="software">Software &amp; Data</button>
+      <button class="filter-btn" data-filter="ai">AI &amp; Machine Learning</button>
+      <button class="filter-btn" data-filter="vision">Computer Vision</button>
+      <button class="filter-btn" data-filter="robotics">Robotics &amp; Autonomy</button>
+      <button class="filter-btn" data-filter="embedded">Embedded &amp; FPGA</button>
+      <button class="filter-btn" data-filter="automation">Automation &amp; PLC</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- 1 -->
+      <article class="project-card glass" data-category="software">
+        <div class="project-banner"><i class="fa-solid fa-plane-departure project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Flight Price Tracker &amp; Alerting Bot (Modern C++)</h3>
+          <p class="project-description">
+            Cross-platform C++17 service monitoring 127 European routes from 10 German airports and pushing
+            new-price-low alerts through the Telegram Bot API. SQLite persistence with RAII wrappers and
+            PRAGMA-based schema migration; the fare API sits behind a single client module, which allowed
+            two complete data-source migrations without touching database or alerting logic. A GitHub Actions
+            CI matrix builds on Windows/MSVC and Linux/GCC with an offline smoke test, plus a scheduled
+            workflow sweeping every six hours.
           </p>
-          <p>
-            My technical work centers around <strong>Software Development (Python, C/C++)</strong>, <strong>Software Test
-  Automation & CI/CD Pipelines (PyTest, Linux, Bash)</strong>, <strong>Embedded Software Development</strong>, and
-  <strong>Deep Learning & Computer Vision (PyTorch, ROS, SLAM)</strong>.
+          <div class="tech-tags">
+            <span class="tag">C++17</span>
+            <span class="tag">CMake</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">libcurl (cpr)</span>
+            <span class="tag">nlohmann/json</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">REST API</span>
+          </div>
+          <a class="repo-link" href="https://github.com/farhadvaseghi/Flight-Price-Tracker-and-Alerting-Bot" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View source</a>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="project-card glass" data-category="ai robotics">
+        <div class="project-banner"><i class="fa-solid fa-network-wired project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Pedestrian Trajectory Prediction with Graph Attention Networks</h3>
+          <p class="project-description">
+            Hybrid Spatial-Temporal Graph Attention Network (ST-GAT) combined with a CNN on a
+            sequence-to-sequence architecture, modelling spatial-temporal interactions between pedestrians
+            to improve prediction accuracy in dense, dynamic scenes.
           </p>
-
-          <div class="education-container">
-            <h3><i class="fa-solid fa-university"></i> Education</h3>
-            <div class="edu-item">
-              <div class="edu-date">Apr 2024 — Nov 2026</div>
-              <div class="edu-details">
-                <strong>M.Sc. Autonomy Technologies</strong>
-                <p>Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany</p>
-              </div>
-            </div>
-            <div class="edu-item">
-              <div class="edu-date">Sep 2017 — Jul 2021</div>
-              <div class="edu-details">
-                <strong>B.Sc. Electrical Engineering</strong>
-                <p>Isfahan University of Technology</p>
-              </div>
-            </div>
+          <div class="tech-tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">Graph Attention Network</span>
+            <span class="tag">CNN</span>
+            <span class="tag">Seq2Seq</span>
           </div>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="project-card glass" data-category="embedded vision">
+        <div class="project-banner"><i class="fa-solid fa-road project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Real-Time ADAS Lane Detection on FPGA</h3>
+          <p class="project-description">
+            Real-time lane-detection pipeline (Gaussian and Sobel stages) implemented on a Xilinx Zynq FPGA
+            with BRAM and DSP48 optimisation, interfaced to the ARM core over AXI4-Stream and verified
+            bit-accurately against a reference model in ModelSim.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">Verilog</span>
+            <span class="tag">Xilinx Zynq</span>
+            <span class="tag">Vivado</span>
+            <span class="tag">ModelSim</span>
+            <span class="tag">AXI4-Stream</span>
+            <span class="tag">BRAM / DSP48</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="project-card glass" data-category="robotics">
+        <div class="project-banner"><i class="fa-solid fa-flag-checkered project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Autonomous Racing: Simulation &amp; Trajectory Generation</h3>
+          <p class="project-description">
+            Built the simulated environment, track and obstacle scenarios used to validate a 1:10-scale
+            autonomous racing vehicle, then developed a safety-first trajectory generation layer with
+            dynamic overtaking evaluated against collision risk and speed limits.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">ROS</span>
+            <span class="tag">Gazebo</span>
+            <span class="tag">Python</span>
+            <span class="tag">Motion Planning</span>
+          </div>
+          <a class="repo-link" href="https://github.com/farhadvaseghi/RoboRacer-Shiran" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View source</a>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="project-card glass" data-category="software">
+        <div class="project-banner"><i class="fa-solid fa-globe project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Full-Stack Ordering &amp; Sales-Tracking Platform</h3>
+          <p class="project-description">
+            Interactive web application with an Angular frontend, a Django backend and a SQL database:
+            responsive ordering interfaces plus administrative sales dashboards, covered by an
+            end-to-end Playwright test suite.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">Angular</span>
+            <span class="tag">Django</span>
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Playwright</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="project-card glass" data-category="ai vision">
+        <div class="project-banner"><i class="fa-solid fa-cubes project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">3D Medical Image Segmentation with Synthetic Data</h3>
+          <p class="project-description">
+            End-to-end pipeline generating synthetic 3D medical imaging data, then training and evaluating
+            deep-learning segmentation architectures on it in PyTorch.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">3D Segmentation</span>
+            <span class="tag">Synthetic Data</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="project-card glass" data-category="vision robotics">
+        <div class="project-banner"><i class="fa-solid fa-eye project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Stereo Vision Depth Estimation</h3>
+          <p class="project-description">
+            Hybrid disparity algorithm combining semantic stereo matching with classical geometric stereo
+            vision, analysed for depth-estimation performance across varying scene configurations.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">OpenCV</span>
+            <span class="tag">Stereo Vision</span>
+            <span class="tag">Disparity</span>
+            <span class="tag">Depth Estimation</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="project-card glass" data-category="ai vision">
+        <div class="project-banner"><i class="fa-solid fa-pills project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Medication Name Detection from Blister Packs</h3>
+          <p class="project-description">
+            Hybrid CNN and Bi-LSTM model for automated medication-name recognition on blister packaging,
+            built to improve medication management for elderly and visually impaired users.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">CNN</span>
+            <span class="tag">Bi-LSTM</span>
+            <span class="tag">OCR</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="project-card glass" data-category="automation">
+        <div class="project-banner"><i class="fa-solid fa-warehouse project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Automated High-Bay Storage &amp; Retrieval System (AS/RS)</h3>
+          <p class="project-description">
+            Fully automated high-bay warehouse with a three-axis crane stacker, simulated in Factory I/O and
+            driven by state-machine sequential control written in Siemens TIA Portal, including position
+            tracking and safety interlocks.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">Siemens TIA Portal</span>
+            <span class="tag">SIMATIC S7</span>
+            <span class="tag">Factory I/O</span>
+            <span class="tag">State Machines</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="project-card glass" data-category="automation">
+        <div class="project-banner"><i class="fa-solid fa-bottle-water project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Automated Bottling &amp; Sorting Conveyor Line</h3>
+          <p class="project-description">
+            Bottling, filling and sorting conveyor system implemented in ladder logic and validated in a
+            Factory I/O simulation: sequential control of motor operation, safety interlocks and
+            timer-based filling (TON).
+          </p>
+          <div class="tech-tags">
+            <span class="tag">Siemens TIA Portal</span>
+            <span class="tag">Ladder Logic</span>
+            <span class="tag">Factory I/O</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 11 -->
+      <article class="project-card glass" data-category="embedded">
+        <div class="project-banner"><i class="fa-solid fa-tower-broadcast project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Acoustic Beamforming &amp; Sound Source Localization</h3>
+          <p class="project-description">
+            Implemented and evaluated sound-power estimation algorithms on an acoustic camera
+            (MiniDSP UMA-16), benchmarking beamforming and localisation methods for accuracy and
+            source separation.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">Beamforming</span>
+            <span class="tag">Array Signal Processing</span>
+            <span class="tag">MiniDSP UMA-16</span>
+            <span class="tag">MATLAB</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 12 -->
+      <article class="project-card glass" data-category="embedded">
+        <div class="project-banner"><i class="fa-solid fa-wave-square project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">FPGA Waveform Signal Generator (Verilog)</h3>
+          <p class="project-description">
+            Multi-waveform signal generator written in Verilog for a Xilinx Spartan-6 LX9 FPGA, taken
+            through design, synthesis and hardware testing in Vivado.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">Verilog</span>
+            <span class="tag">Xilinx Spartan-6</span>
+            <span class="tag">Vivado</span>
+            <span class="tag">RTL</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 13 -->
+      <article class="project-card glass" data-category="ai">
+        <div class="project-banner"><i class="fa-solid fa-gamepad project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Reinforcement Learning Snake Agent (Deep Q-Learning)</h3>
+          <p class="project-description">
+            Game-playing agent trained by reinforcement learning with Deep Q-Networks in PyTorch, learning
+            to navigate the environment and collect food efficiently.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">Deep Q-Learning</span>
+            <span class="tag">Reinforcement Learning</span>
+          </div>
+          <a class="repo-link" href="https://github.com/farhadvaseghi/AI-Snake-Game" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View source</a>
+        </div>
+      </article>
+
+      <!-- 14 -->
+      <article class="project-card glass" data-category="software">
+        <div class="project-banner"><i class="fa-solid fa-chart-pie project-icon" aria-hidden="true"></i></div>
+        <div class="project-body">
+          <h3 class="project-title">Supply-Chain Reporting Automation with Power BI</h3>
+          <p class="project-description">
+            Automated reporting workflows for supply-chain processes using Power BI and Power Automate,
+            integrating Excel data for real-time dashboard updates and cutting out manual data entry.
+          </p>
+          <div class="tech-tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">Power Automate</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Process Automation</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="no-results" id="no-results" hidden>No projects in this category yet.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="section-header">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="section-underline"></div>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Programming Languages</h3>
+        <div class="skill-pills">
+          <span class="pill"><i class="fa-brands fa-python" aria-hidden="true"></i> Python</span>
+          <span class="pill">C / C++</span>
+          <span class="pill"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript / TypeScript</span>
+          <span class="pill">MATLAB / Simulink</span>
+          <span class="pill">C#</span>
+          <span class="pill">Java</span>
+          <span class="pill">SQL</span>
+          <span class="pill">Bash</span>
+          <span class="pill">HTML / CSS</span>
+          <span class="pill">Assembly</span>
         </div>
       </div>
-    </section>
 
-    <!-- Work Experience Section -->
-    <section id="experience" class="section">
-      <div class="section-header">
-        <h2 class="section-title">Work Experience</h2>
-        <div class="section-underline"></div>
-      </div>
-
-      <div class="timeline">
-        <!-- Item 1: FAU LITES (Aug 2026 - Present) -->
-        <div class="timeline-item glass">
-          <div class="timeline-badge"><i class="fa-solid fa-laptop-code"></i></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Python Developer / Research Assistant</h3>
-                <h4 class="company">FAU Erlangen-Nürnberg (LITES Chair) — Germany</h4>
-              </div>
-              <span class="timeline-date">Aug 2026 — Present</span>
-            </div>
-            <ul>
-              <li>Maintained a distributed Python software codebase for 3D particle-movement simulation across multiple
-  project repositories.</li>
-              <li>Refactored 3D post-processing GUI with OOP class structures, replacing legacy code with dynamic user
-  controls.</li>
-              <li>Developed an interactive 3D vessel design tool enabling parametric generation of 3D vessel networks.</li>
-            </ul>
-            <div class="tech-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Software Development</span>
-              <span class="tag">3D Visualization</span>
-              <span class="tag">Scientific Computing</span>
-              <span class="tag">Simulation</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Item 2: FAU CTFM (Apr 2026 - Jul 2026) -->
-        <div class="timeline-item glass">
-          <div class="timeline-badge"><i class="fa-solid fa-terminal"></i></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Embedded Software & Systems Developer</h3>
-                <h4 class="company">FAU Erlangen-Nürnberg (CTFM Chair) — Germany</h4>
-              </div>
-              <span class="timeline-date">Apr 2026 — Jul 2026</span>
-            </div>
-            <ul>
-              <li>Developed an event-driven Python backend utilizing asynchronous programming, multithreading, and PySide6
-  GUI for real-time hardware telemetry logging.</li>
-              <li>Programmed embedded control logic for hardware synchronization (Arduino Mega, 24 pneumatic valves, SQLite
-  database).</li>
-            </ul>
-            <div class="tech-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Embedded Software</span>
-              <span class="tag">PySide6</span>
-              <span class="tag">SQLite</span>
-              <span class="tag">Multithreading</span>
-              <span class="tag">Arduino</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Item 3: FAU IPT (Apr 2026 - Present) -->
-        <div class="timeline-item glass">
-          <div class="timeline-badge"><i class="fa-solid fa-chart-line"></i></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Data & Market Research Analyst</h3>
-                <h4 class="company">FAU Erlangen-Nürnberg (IPT Chair) — Germany</h4>
-              </div>
-              <span class="timeline-date">Apr 2026 — Present</span>
-            </div>
-            <ul>
-              <li>Analyzed Tracxn database (5M+ startups) to extract data-driven market insights and define Proof of Concept
-  (PoC) case studies.</li>
-              <li>Applied statistical data evaluation to map product profiles to commercial processes.</li>
-            </ul>
-            <div class="tech-tags">
-              <span class="tag">Data Analysis</span>
-              <span class="tag">Market Research</span>
-              <span class="tag">Statistical Evaluation</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Item 4: Fraunhofer Institute (Mar 2025 - Apr 2026) -->
-        <div class="timeline-item glass">
-          <div class="timeline-badge"><i class="fa-solid fa-vial"></i></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Software Test Automation Engineer</h3>
-                <h4 class="company">Fraunhofer Institute — Germany</h4>
-              </div>
-              <span class="timeline-date">Mar 2025 — Apr 2026</span>
-            </div>
-            <ul>
-              <li>Engineered scalable automated testing frameworks using Python, Bash scripting, and PyTest to validate
-  automotive DSP algorithms in a Linux environment.</li>
-              <li>Optimized CI/CD validation pipelines to ensure continuous testing, performance verification, and data
-  integrity for embedded audio applications.</li>
-              <li>Designed interactive Human-Machine Interfaces (HMI) using JavaScript and Max/MSP to streamline testing and
-  software development workflows.</li>
-            </ul>
-            <div class="tech-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Software Testing</span>
-              <span class="tag">PyTest</span>
-              <span class="tag">CI/CD Pipelines</span>
-              <span class="tag">Linux</span>
-              <span class="tag">Embedded Testing</span>
-              <span class="tag">JavaScript</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Item 5: FAU LHFT (Aug 2024 - Oct 2024) -->
-        <div class="timeline-item glass">
-          <div class="timeline-badge"><i class="fa-solid fa-robot"></i></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Robotics Software Engineer</h3>
-                <h4 class="company">FAU Erlangen-Nürnberg (LHFT Chair) — Germany</h4>
-              </div>
-              <span class="timeline-date">Aug 2024 — Oct 2024</span>
-            </div>
-            <ul>
-              <li>Developed SLAM-based self-exploration and trajectory planning algorithms for autonomous robotic
-  navigation.</li>
-              <li>Utilized ROS and Gazebo for spatial data processing and indoor tracking simulation.</li>
-            </ul>
-            <div class="tech-tags">
-              <span class="tag">ROS</span>
-              <span class="tag">Gazebo</span>
-              <span class="tag">SLAM</span>
-              <span class="tag">Robotics Software</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Item 6: RASA MOJE (Jul 2020 - Mar 2021) -->
-        <div class="timeline-item glass">
-          <div class="timeline-badge"><i class="fa-solid fa-car"></i></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3>Embedded Software & ADAS Intern</h3>
-                <h4 class="company">RASA MOJE Company — Iran</h4>
-              </div>
-              <span class="timeline-date">Jul 2020 — Mar 2021</span>
-            </div>
-            <ul>
-              <li>Developed a real-time signal processing framework in MATLAB/Python for Adaptive Cruise Control (ADAS)
-  embedded environments.</li>
-              <li>Interfaced with TI mmWave radar hardware to parse FMCW sensor streams and developed MATLAB GUI
-  visualizers.</li>
-            </ul>
-            <div class="tech-tags">
-              <span class="tag">Embedded Software</span>
-              <span class="tag">Python</span>
-              <span class="tag">MATLAB</span>
-              <span class="tag">ADAS</span>
-              <span class="tag">Signal Processing</span>
-            </div>
-          </div>
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-brain" aria-hidden="true"></i> Machine Learning &amp; AI</h3>
+        <div class="skill-pills">
+          <span class="pill">PyTorch</span>
+          <span class="pill">TensorFlow</span>
+          <span class="pill">Scikit-Learn</span>
+          <span class="pill">CNNs</span>
+          <span class="pill">Vision Transformers</span>
+          <span class="pill">GANs</span>
+          <span class="pill">Graph Neural Networks (GAT)</span>
+          <span class="pill">Seq2Seq / Bi-LSTM</span>
+          <span class="pill">Deep Q-Learning</span>
+          <span class="pill">LLMs / Agents / RAG</span>
+          <span class="pill">Pandas / NumPy</span>
         </div>
       </div>
-    </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section">
-      <div class="section-header">
-        <h2 class="section-title">Software & AI Projects</h2>
-        <div class="section-underline"></div>
-      </div>
-
-      <!-- Filter Buttons -->
-      <div class="project-filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="ai">AI & Deep Learning</button>
-        <button class="filter-btn" data-filter="cv">Computer Vision & Robotics</button>
-        <button class="filter-btn" data-filter="web">Web & Software</button>
-      </div>
-
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="project-card glass" data-category="ai cv">
-          <div class="project-banner"><i class="fa-solid fa-network-wired project-icon"></i></div>
-          <div class="project-body">
-            <h3 class="project-title">Pedestrian Trajectory Prediction (ST-GAT)</h3>
-            <p class="project-description">
-              Proposed a hybrid Spatial-Temporal Graph Attention Network (ST-GAT) + CNN Seq2Seq model in PyTorch to predict
-  future pedestrian trajectories in crowded environments.
-            </p>
-            <div class="tech-tags">
-              <span class="tag">PyTorch</span>
-              <span class="tag">GNN / ST-GAT</span>
-              <span class="tag">CNN</span>
-              <span class="tag">Seq2Seq</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="project-card glass" data-category="ai cv">
-          <div class="project-banner"><i class="fa-solid fa-pills project-icon"></i></div>
-          <div class="project-body">
-            <h3 class="project-title">Assistive Medication Recognition AI</h3>
-            <p class="project-description">
-              Developed a hybrid CNN and Bi-LSTM model to automate drug name recognition on medication blister packs for
-  elderly and visually impaired users.
-            </p>
-            <div class="tech-tags">
-              <span class="tag">PyTorch</span>
-              <span class="tag">CNN</span>
-              <span class="tag">Bi-LSTM</span>
-              <span class="tag">Healthcare AI</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="project-card glass" data-category="cv">
-          <div class="project-banner"><i class="fa-solid fa-car-side project-icon"></i></div>
-          <div class="project-body">
-            <h3 class="project-title">Autonomous Racing Simulation & Motion Planning</h3>
-            <p class="project-description">
-              Designed high-fidelity ROS track environments and implemented dynamic overtaking/trajectory generation
-  algorithms evaluated for collision risk and speed limits.
-            </p>
-            <div class="tech-tags">
-              <span class="tag">ROS</span>
-              <span class="tag">Python</span>
-              <span class="tag">Trajectory Planning</span>
-              <span class="tag">Simulation</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 4 -->
-        <div class="project-card glass" data-category="ai cv">
-          <div class="project-banner"><i class="fa-solid fa-cubes project-icon"></i></div>
-          <div class="project-body">
-            <h3 class="project-title">Synthetic 3D Medical Image Segmentation</h3>
-            <p class="project-description">
-              Built an end-to-end pipeline for generating synthetic 3D medical imaging data and trained deep learning
-  segmentation architectures in PyTorch.
-            </p>
-            <div class="tech-tags">
-              <span class="tag">PyTorch</span>
-              <span class="tag">3D Segmentation</span>
-              <span class="tag">Synthetic Data</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 5 -->
-        <div class="project-card glass" data-category="ai">
-          <div class="project-banner"><i class="fa-solid fa-gamepad project-icon"></i></div>
-          <div class="project-body">
-            <h3 class="project-title">Deep Q-Learning (DQN) Snake Agent</h3>
-            <p class="project-description">
-              Trained an autonomous game-playing agent using Reinforcement Learning (Deep Q-Networks) in PyTorch to navigate
-  environments efficiently.
-            </p>
-            <div class="tech-tags">
-              <span class="tag">Reinforcement Learning</span>
-              <span class="tag">DQN</span>
-              <span class="tag">PyTorch</span>
-              <span class="tag">Python</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 6 -->
-        <div class="project-card glass" data-category="web">
-          <div class="project-banner"><i class="fa-solid fa-globe project-icon"></i></div>
-          <div class="project-body">
-            <h3 class="project-title">Full-Stack Ordering & Dashboard Platform</h3>
-            <p class="project-description">
-              Interactive web application featuring an Angular frontend, Django Python backend, SQL storage, and
-  administrative sales tracking dashboards.
-            </p>
-            <div class="tech-tags">
-              <span class="tag">Angular</span>
-              <span class="tag">Django</span>
-              <span class="tag">Python</span>
-              <span class="tag">SQL</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 7 -->
-        <div class="project-card glass" data-category="cv">
-          <div class="project-banner"><i class="fa-solid fa-eye project-icon"></i></div>
-          <div class="project-body">
-            <h3 class="project-title">Stereo Vision Depth Estimation</h3>
-            <p class="project-description">
-              Developed a hybrid disparity calculation algorithm combining semantic stereo matching with geometric vision for
-  accurate depth mapping.
-            </p>
-            <div class="tech-tags">
-              <span class="tag">OpenCV</span>
-              <span class="tag">Stereo Vision</span>
-              <span class="tag">Depth Estimation</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 8 -->
-        <div class="project-card glass" data-category="web">
-          <div class="project-banner"><i class="fa-solid fa-chart-pie project-icon"></i></div>
-          <div class="project-body">
-            <h3 class="project-title">Automated Supply-Chain Analytics</h3>
-            <p class="project-description">
-              Streamlined reporting workflows using Power Automate and Power BI with dynamic database integration, improving
-  operational transparency.
-            </p>
-            <div class="tech-tags">
-              <span class="tag">Power BI</span>
-              <span class="tag">Power Automate</span>
-              <span class="tag">Process Automation</span>
-            </div>
-          </div>
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-eye" aria-hidden="true"></i> Computer Vision &amp; Perception</h3>
+        <div class="skill-pills">
+          <span class="pill">OpenCV</span>
+          <span class="pill">scikit-image</span>
+          <span class="pill">YOLO / SSD</span>
+          <span class="pill">U-Net / Mask R-CNN</span>
+          <span class="pill">Object Detection</span>
+          <span class="pill">Semantic Segmentation</span>
+          <span class="pill">Stereo Vision</span>
+          <span class="pill">Point Cloud Processing</span>
+          <span class="pill">3D Vision</span>
         </div>
       </div>
-    </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-      <div class="section-header">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="section-underline"></div>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-category glass">
-          <h3><i class="fa-solid fa-code"></i> Programming Languages</h3>
-          <div class="skill-pills">
-            <span class="pill"><i class="fa-brands fa-python"></i> Python</span>
-            <span class="pill">C / C++</span>
-            <span class="pill"><i class="fa-brands fa-js"></i> JavaScript / TypeScript</span>
-            <span class="pill">MATLAB / Simulink</span>
-            <span class="pill">SQL</span>
-            <span class="pill">Bash</span>
-          </div>
-        </div>
-
-        <div class="skill-category glass">
-          <h3><i class="fa-solid fa-brain"></i> Machine Learning & AI</h3>
-          <div class="skill-pills">
-            <span class="pill">PyTorch</span>
-            <span class="pill">TensorFlow</span>
-            <span class="pill">Scikit-Learn</span>
-            <span class="pill">CNNs / Transformers / GANs</span>
-            <span class="pill">Graph Neural Networks (GNN)</span>
-            <span class="pill">Reinforcement Learning (DQN)</span>
-            <span class="pill">LLMs / Agents / RAG</span>
-          </div>
-        </div>
-
-        <div class="skill-category glass">
-          <h3><i class="fa-solid fa-microchip"></i> Embedded Software & Robotics</h3>
-          <div class="skill-pills">
-            <span class="pill">Embedded Software Development</span>
-            <span class="pill">Arduino / Raspberry Pi</span>
-            <span class="pill">ROS (Robot Operating System)</span>
-            <span class="pill">Gazebo / CARLA</span>
-            <span class="pill">SLAM & Path Planning</span>
-            <span class="pill">OpenCV & Stereo Vision</span>
-          </div>
-        </div>
-
-        <div class="skill-category glass">
-          <h3><i class="fa-solid fa-vial"></i> Software Testing & DevOps</h3>
-          <div class="skill-pills">
-            <span class="pill">PyTest / Test Automation</span>
-            <span class="pill">Unit & Integration Testing</span>
-            <span class="pill"><i class="fa-brands fa-docker"></i> Docker</span>
-            <span class="pill"><i class="fa-brands fa-git-alt"></i> Git / GitHub CI/CD</span>
-            <span class="pill">Linux (Ubuntu)</span>
-            <span class="pill">Django / FastAPI</span>
-          </div>
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-robot" aria-hidden="true"></i> Robotics, Control &amp; Autonomy</h3>
+        <div class="skill-pills">
+          <span class="pill">ROS</span>
+          <span class="pill">Gazebo</span>
+          <span class="pill">CARLA / Apollo</span>
+          <span class="pill">SLAM</span>
+          <span class="pill">Sensor Fusion</span>
+          <span class="pill">LiDAR / Radar / Camera</span>
+          <span class="pill">Model Predictive Control</span>
+          <span class="pill">PID / State-Space</span>
+          <span class="pill">Motion Planning</span>
+          <span class="pill">Kinematics &amp; Dynamics</span>
         </div>
       </div>
-    </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-      <div class="section-header">
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="section-underline"></div>
-      </div>
-
-      <div class="contact-card glass">
-        <p>I am currently open to exciting opportunities in Software Engineering, Test Automation, Embedded Software, and
-  AI/ML Development.</p>
-        <div class="contact-info-list">
-          <div><i class="fa-solid fa-location-dot"></i> Erlangen, Germany</div>
-          <div><i class="fa-solid fa-language"></i> English (C1), German (B2), Persian (Native)</div>
-        </div>
-        <div class="contact-actions">
-          <a href="mailto:farhadvaseghi1998@gmail.com" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send
-  Email</a>
-          <a href="https://linkedin.com/in/farhad-vaseghi" target="_blank" class="btn btn-secondary"><i class="fa-brands
-  fa-linkedin"></i> LinkedIn</a>
-          <a href="https://github.com/farhadvaseghi" target="_blank" class="btn btn-secondary"><i class="fa-brands
-  fa-github"></i> GitHub</a>
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-microchip" aria-hidden="true"></i> Embedded &amp; Digital Design</h3>
+        <div class="skill-pills">
+          <span class="pill">STM32</span>
+          <span class="pill">ESP32</span>
+          <span class="pill">Arduino / AVR</span>
+          <span class="pill">ARM Microcontrollers</span>
+          <span class="pill">Raspberry Pi</span>
+          <span class="pill">UART / SPI / I2C / CAN</span>
+          <span class="pill">GPIO / ADC / PWM</span>
+          <span class="pill">Verilog / VHDL</span>
+          <span class="pill">Vivado / ModelSim</span>
+          <span class="pill">Xilinx Zynq / Spartan-6</span>
+          <span class="pill">RTL &amp; Synthesis</span>
+          <span class="pill">PCB Design</span>
+          <span class="pill">Oscilloscope / Logic Analyzer</span>
         </div>
       </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <p>&copy; <span id="year"></span> Farhad Vaseghi. Built with ❤️  for GitHub Pages.</p>
-    </footer>
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-industry" aria-hidden="true"></i> Industrial Automation</h3>
+        <div class="skill-pills">
+          <span class="pill">PLC Programming</span>
+          <span class="pill">Siemens TIA Portal</span>
+          <span class="pill">SIMATIC S7</span>
+          <span class="pill">WinCC / PCS7</span>
+          <span class="pill">SCADA / HMI</span>
+          <span class="pill">Ladder Logic</span>
+          <span class="pill">Factory I/O</span>
+          <span class="pill">LabVIEW</span>
+        </div>
+      </div>
 
-    <script src="script.js"></script>
-  </body>
-  </html>
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-vial" aria-hidden="true"></i> Testing, DevOps &amp; Tooling</h3>
+        <div class="skill-pills">
+          <span class="pill">PyTest</span>
+          <span class="pill">Playwright</span>
+          <span class="pill">Unit / Integration / E2E</span>
+          <span class="pill">HIL Testing</span>
+          <span class="pill"><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker</span>
+          <span class="pill"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git / GitHub / GitLab</span>
+          <span class="pill">Jenkins</span>
+          <span class="pill">GitHub Actions / GitLab CI</span>
+          <span class="pill">CMake</span>
+          <span class="pill"><i class="fa-brands fa-linux" aria-hidden="true"></i> Linux (Ubuntu)</span>
+          <span class="pill">Jira / Confluence</span>
+          <span class="pill">Agile / Scrum</span>
+        </div>
+      </div>
+
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-server" aria-hidden="true"></i> Backend, Data &amp; Deployment</h3>
+        <div class="skill-pills">
+          <span class="pill">Django</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">Angular</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">PySide6 / PyQt</span>
+          <span class="pill">RESTful APIs</span>
+          <span class="pill">TCP/IP / UDP / Sockets</span>
+          <span class="pill">PostgreSQL / MySQL</span>
+          <span class="pill">SQLite / MongoDB</span>
+          <span class="pill">TensorRT / ONNX</span>
+          <span class="pill">NVIDIA Jetson</span>
+          <span class="pill">Weights &amp; Biases</span>
+        </div>
+      </div>
+
+      <div class="skill-category glass">
+        <h3><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i> Signal Processing &amp; Acoustics</h3>
+        <div class="skill-pills">
+          <span class="pill">FFT</span>
+          <span class="pill">Digital Filtering</span>
+          <span class="pill">Beamforming</span>
+          <span class="pill">Sound Source Localization</span>
+          <span class="pill">Array Signal Processing</span>
+          <span class="pill">mmWave / FMCW Radar</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="section-header">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="section-underline"></div>
+    </div>
+
+    <div class="contact-card glass">
+      <p>
+        I am open to roles in software engineering, test automation, embedded and FPGA development,
+        and applied machine learning — full-time from December 2026, and as a working student before then.
+      </p>
+      <div class="contact-info-list">
+        <div><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Erlangen, Germany — willing to relocate</div>
+        <div><i class="fa-solid fa-passport" aria-hidden="true"></i> No visa sponsorship required</div>
+        <div><i class="fa-solid fa-language" aria-hidden="true"></i> English (C1) · German (B2) · Persian (Native)</div>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:farhadvaseghi1998@gmail.com" class="btn btn-primary"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Email</a>
+        <a href="https://www.linkedin.com/in/farhad-vaseghi" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+        <a href="https://github.com/farhadvaseghi" target="_blank" rel="noopener" class="btn btn-secondary"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Farhad Vaseghi · Erlangen, Germany</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
