@@ -19,6 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Embedded & FPGA Developer",
     "Machine Learning & Computer Vision Engineer",
     "Robotics & Autonomous Systems Engineer",
+    "Simulation Engineer (CST, COMSOL, ANSYS)",
   ];
 
   if (typewriter) {
